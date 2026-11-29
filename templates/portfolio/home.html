@@ -10,46 +10,68 @@
                 <hr>
 
                 <h5>About me</h5>
-                <p>I'm an engineering student at the American University of Beirut. Most of what I build is in Python: small web apps, desktop tools, and machine learning projects for class. Lately I've been spending a lot of time on cloud deployment, which is how this site ended up on Azure.</p>
+                <p>I'm a senior engineering student at the American University of Beirut. I like building things people actually use, so most of my projects end up as an app or a website rather than just a notebook.</p>
+                <p>Most of what I write is in Python. In class I've built web apps with Django and Flask, desktop apps with Tkinter and PyQt, and machine learning models for satellite images, GPS data and movie ratings. This semester I'm also learning how to put software in production: testing, CI/CD pipelines and cloud hosting, which is how this site ended up on Azure.</p>
+                <p>Right now most of my time goes to my final year project, a wearable for elderly people that tracks their health and alerts their family when something is wrong.</p>
 
-                <h5>What I work with</h5>
+                <h5 class="mt-4">What I work with</h5>
                 <ul>
-                    <li>Languages: Python, SQL, JavaScript</li>
-                    <li>Web: Django, Flask, REST APIs, Postman</li>
-                    <li>Desktop: Tkinter, PyQt</li>
-                    <li>Machine learning: Jupyter, KNN, regression, neural networks</li>
-                    <li>Tools: Git and GitHub, Jenkins, PyBuilder, Microsoft Azure</li>
+                    <li><strong>Languages:</strong> Python, SQL, JavaScript</li>
+                    <li><strong>Web:</strong> Django, Flask, REST APIs, Postman, React (basics)</li>
+                    <li><strong>Desktop:</strong> Tkinter, PyQt5, SQLite</li>
+                    <li><strong>Machine learning:</strong> pandas, scikit-learn, Random Forest, XGBoost, LightGBM, KNN, neural networks, Google Earth Engine</li>
+                    <li><strong>Testing and quality:</strong> pytest, unittest, coverage, flake8, bandit, cProfile, line_profiler, memory_profiler</li>
+                    <li><strong>DevOps and cloud:</strong> Git and GitHub, Jenkins, PyBuilder, Makefiles, Azure App Service, Azure Functions</li>
                 </ul>
 
-                <h5>Projects</h5>
+                <h5 class="mt-4">Projects</h5>
                 <div class="mb-3">
-                    <h6>Meeting Memory</h6>
-                    <p class="text-muted">Desktop app</p>
-                    <p>Records meetings and pulls out the decisions, tasks and open issues, with an assistant you can ask questions during the meeting.</p>
+                    <h6>Beqaa Crop Detector</h6>
+                    <p class="text-muted mb-1">EECE 490 &ndash; Machine Learning &middot; team of four</p>
+                    <p>We wanted to know if you can tell which crop grows where in Lebanon's Beqaa Valley using only free satellite data. We took nine months of Sentinel-2 images, computed 157 features per pixel (vegetation and water indices over the season), and trained five classifiers, including Random Forest, XGBoost and LightGBM, on six FAO crop classes. To keep the test honest, we split the data by spatial blocks instead of random pixels, since neighbouring pixels look almost the same. The result is a crop map of the whole valley and an interactive web map that goes with it.</p>
                 </div>
 
                 <div class="mb-3">
-                    <h6>Beqaa Crop Detector</h6>
-                    <p class="text-muted">EECE 490 &ndash; Machine Learning</p>
-                    <p>Maps which crops are growing across the Beqaa valley using satellite imagery.</p>
+                    <h6>Meeting Memory</h6>
+                    <p class="text-muted mb-1">Personal project</p>
+                    <p>An app that remembers your meetings for you. It syncs with Google Calendar, transcribes calls live, writes the minutes, and pulls out the decisions, tasks, issues and risks for you to confirm. Before the next meeting it gives you a short brief of what happened last time. There's a desktop version that floats above the call and hides itself during screen shares.</p>
+                </div>
+
+                <div class="mb-3">
+                    <h6>Walking Trajectory Prediction</h6>
+                    <p class="text-muted mb-1">Machine learning project</p>
+                    <p>Predicts a person's next GPS position from their last few positions, using walking data recorded in Jeddah. I compared models on how far off the predicted point was and plotted the predicted paths against the real ones.</p>
+                </div>
+
+                <div class="mb-3">
+                    <h6>Movie Recommender</h6>
+                    <p class="text-muted mb-1">Machine learning project</p>
+                    <p>A recommender built on the MovieLens dataset, with extra IMDB data such as plots, languages and ratings. I also tried using a language model to tag movies by theme and mood, to see if the tags make the suggestions better.</p>
+                </div>
+
+                <div class="mb-3">
+                    <h6>School Management System</h6>
+                    <p class="text-muted mb-1">EECE 435 &ndash; Software Tools Lab &middot; with a partner</p>
+                    <p>A desktop app for managing students, instructors and courses. It has two interfaces, one in Tkinter and one in PyQt5, sharing the same backend: Python classes and an SQLite database with search, editing, backups and CSV export.</p>
                 </div>
 
                 <div class="mb-3">
                     <h6>This portfolio</h6>
-                    <p class="text-muted">EECE 439 &ndash; Cloud Computing</p>
-                    <p>Built with Django, kept on GitHub, and deployed on Azure App Service.</p>
+                    <p class="text-muted mb-1">EECE 439 &ndash; Cloud Computing</p>
+                    <p>Built with Django, kept on GitHub, and deployed on Azure App Service. The Collaborate page saves requests to a database, and I can review them in an admin dashboard.</p>
                 </div>
 
-                <h5>Education</h5>
+                <h5 class="mt-4">Education</h5>
                 <div class="mb-3">
                     <h6>Bachelor of Engineering</h6>
-                    <p class="text-muted">American University of Beirut</p>
+                    <p class="text-muted mb-1">American University of Beirut</p>
+                    <p>Relevant courses: Cloud Computing, Machine Learning, Software Tools Lab, Final Year Project.</p>
                 </div>
             </div>
         </div>
     </div>
     <div class="col-md-4">
-        <div class="card">
+        <div class="card mb-4">
             <div class="card-body text-center">
                 <div class="profile-image mb-3 mx-auto d-flex align-items-center justify-content-center"
                      style="width: 160px; height: 160px; background-color: #2c3e50; color: white; font-size: 3rem;">LN</div>
@@ -59,6 +81,17 @@
                     <i class="fab fa-github"></i> <a href="https://github.com/leanassrallah11-star">github.com/leanassrallah11-star</a>
                 </p>
                 <a href="{% url 'collaborate' %}" class="btn btn-primary">Work with me</a>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Interested in</h5>
+                <ul class="mb-0">
+                    <li>Applied machine learning</li>
+                    <li>Health tech and wearables</li>
+                    <li>Cloud and DevOps</li>
+                    <li>Tools that save people time</li>
+                </ul>
             </div>
         </div>
     </div>
