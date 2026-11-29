@@ -5,76 +5,62 @@
     <div class="col-md-8">
         <div class="card mb-4">
             <div class="card-body">
-                <h1 class="card-title">John A. Smith</h1>
-                <h4 class="text-muted">Senior Software Engineer</h4>
+                <h1 class="card-title">Lea Nasrallah</h1>
+                <h4 class="text-muted">Computer Engineering student at AUB</h4>
                 <hr>
-                
-                <h5>Professional Summary</h5>
-                <p>Innovative and detail-oriented software engineer with over 8 years of experience in developing scalable applications and leading technical teams. Specialized in full-stack development with a focus on creating efficient, user-friendly solutions.</p>
 
-                <h5>Skills</h5>
+                <h5>About me</h5>
+                <p>I'm an engineering student at the American University of Beirut. Most of what I build is in Python: small web apps, desktop tools, and machine learning projects for class. Lately I've been spending a lot of time on cloud deployment, which is how this site ended up on Azure.</p>
+
+                <h5>What I work with</h5>
                 <ul>
-                    <li>Programming Languages: Python, JavaScript, Java, C++</li>
-                    <li>Frameworks: Django, React, Spring Boot</li>
-                    <li>Databases: PostgreSQL, MongoDB, Redis</li>
-                    <li>Cloud Platforms: AWS, Azure</li>
-                    <li>DevOps: Docker, Kubernetes, CI/CD</li>
+                    <li>Languages: Python, SQL, JavaScript</li>
+                    <li>Web: Django, Flask, REST APIs, Postman</li>
+                    <li>Desktop: Tkinter, PyQt</li>
+                    <li>Machine learning: Jupyter, KNN, regression, neural networks</li>
+                    <li>Tools: Git and GitHub, Jenkins, PyBuilder, Microsoft Azure</li>
                 </ul>
 
-                <h5>Professional Experience</h5>
+                <h5>Projects</h5>
                 <div class="mb-3">
-                    <h6>Senior Software Engineer - Tech Innovations Inc.</h6>
-                    <p class="text-muted">2020 - Present</p>
-                    <ul>
-                        <li>Led development of microservices architecture serving 1M+ users</li>
-                        <li>Implemented CI/CD pipelines reducing deployment time by 60%</li>
-                        <li>Mentored junior developers and conducted code reviews</li>
-                    </ul>
+                    <h6>Meeting Memory</h6>
+                    <p class="text-muted">Desktop app</p>
+                    <p>Records meetings and pulls out the decisions, tasks and open issues, with an assistant you can ask questions during the meeting.</p>
                 </div>
 
                 <div class="mb-3">
-                    <h6>Software Engineer - Digital Solutions Ltd.</h6>
-                    <p class="text-muted">2017 - 2020</p>
-                    <ul>
-                        <li>Developed and maintained multiple web applications</li>
-                        <li>Optimized database queries improving performance by 40%</li>
-                        <li>Collaborated with UX team to implement responsive designs</li>
-                    </ul>
+                    <h6>Beqaa Crop Detector</h6>
+                    <p class="text-muted">EECE 490 &ndash; Machine Learning</p>
+                    <p>Maps which crops are growing across the Beqaa valley using satellite imagery.</p>
+                </div>
+
+                <div class="mb-3">
+                    <h6>This portfolio</h6>
+                    <p class="text-muted">EECE 439 &ndash; Cloud Computing</p>
+                    <p>Built with Django, kept on GitHub, and deployed on Azure App Service.</p>
                 </div>
 
                 <h5>Education</h5>
                 <div class="mb-3">
-                    <h6>Master of Science in Computer Science</h6>
-                    <p class="text-muted">Stanford University, 2017</p>
+                    <h6>Bachelor of Engineering</h6>
+                    <p class="text-muted">American University of Beirut</p>
                 </div>
-                <div class="mb-3">
-                    <h6>Bachelor of Science in Computer Engineering</h6>
-                    <p class="text-muted">MIT, 2015</p>
-                </div>
-
-                <h5>Certifications</h5>
-                <ul>
-                    <li>AWS Certified Solutions Architect</li>
-                    <li>Google Cloud Professional Developer</li>
-                    <li>Certified Scrum Master</li>
-                </ul>
             </div>
         </div>
     </div>
     <div class="col-md-4">
         <div class="card">
             <div class="card-body text-center">
-                <img src="https://via.placeholder.com/300" alt="John A. Smith" class="profile-image mb-3">
-                <h5 class="card-title">Contact Information</h5>
+                <div class="profile-image mb-3 mx-auto d-flex align-items-center justify-content-center"
+                     style="width: 160px; height: 160px; background-color: #2c3e50; color: white; font-size: 3rem;">LN</div>
+                <h5 class="card-title">Get in touch</h5>
                 <p class="card-text">
-                    <i class="fas fa-envelope"></i> john.smith@email.com<br>
-                    <i class="fas fa-phone"></i> +1 (555) 123-4567<br>
-                    <i class="fas fa-map-marker-alt"></i> San Francisco, CA<br>
-                    <i class="fab fa-linkedin"></i> linkedin.com/in/johnsmith<br>
-                    <i class="fab fa-github"></i> github.com/johnsmith
+                    <i class="fas fa-map-marker-alt"></i> Beirut, Lebanon<br>
+                    <i class="fab fa-github"></i> <a href="https://github.com/leanassrallah11-star">github.com/leanassrallah11-star</a>
                 </p>
+                <a href="{% url 'collaborate' %}" class="btn btn-primary">Work with me</a>
             </div>
         </div>
     </div>
 </div>
-{% endblock %} 
+{% endblock %}
